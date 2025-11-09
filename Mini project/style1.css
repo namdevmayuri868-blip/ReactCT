@@ -1,0 +1,121 @@
+Root Variables for Colors
+:root {
+    --primary-color: #F7DC6F; /* Soft Yellow */
+    --secondary-color: #85C1E9; /* Light Blue */
+    --accent-color: #48C9B0; /* Mint Green */
+    --background-color: #FDFEFE; /* Off-White */
+    --text-color: #34495E; /* Dark Grey */
+}
+
+/* General Styling */
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background-color: var(--primary-color);
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    color: var(--text-color);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    margin: 10px 0 0;
+    background-color: var(--secondary-color);
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+/* Hero Section */
+.hero-section {
+    display: flex;
+    padding: 50px;
+    background-color: var(--primary-color);
+}
+
+.hero-left, .hero-right {
+    flex: 1;
+    padding: 20px;
+    text-align: center;
+    background-color: var(--background-color);
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.hero-left h2, .hero-right h1 {
+    margin-bottom: 20px;
+    color: var(--text-color);
+}
+
+.hero-left .verse-text {
+    font-style: italic;
+}
+
+.hero-right button {
+    background-color: var(--accent-color);
+    border: none;
+    padding: 10px 20px;
+    margin: 10px;
+    color: var(--background-color);
+    cursor: pointer;
+}
+
+/* Domains Section */
+.domains {
+    padding: 50px;
+    text-align: center;
+    background-color: var(--secondary-color);
+}
+
+.domains .domain {
+    display: inline-block;
+    margin: 15px;
+    padding: 20px;
+    background-color: var(--background-color);
+    border: 1px solid var(--primary-color);
+    border-radius: 10px;
+}
+
+/* Chapters Section */
+.chapters {
+    padding: 50px;
+    background-color: var(--accent-color);
+}
+
+.chapters h2 {
+    color: var(--background-color);
+}
+
+.chapters .chapter {
+    margin: 10px;
+    padding: 20px;
+    background-color: var(--background-color);
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    padding: 20px;
+    text-align: center;
+    background-color: var(--secondary-color);
+}

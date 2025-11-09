@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .box {
+        height: 100px;
+        width: 100px;
+        border: 1px solid red;
+      }
+      #container {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+      }.circle {
+        height: 100px;
+        width: 100px;
+        border: 1px solid red;
+        border-radius: 50%;
+      }
+    </style>
+  </head>
+  <body>
+    <input id="inputTag" />
+    <button id="submitBtn">Submit</button>
+    <div id="container"></div>
+    <label for="shapes">shapes</label>
+    <select id="shapes">
+      <option value="">enter shape</option>
+      <option value="circle">circle</option>
+      <option value="box">square</option>
+    </select>
+  </body>
+  <script>
+    const inputTag = document.querySelector("#inputTag");
+    const submitBtn = document.getElementById("submitBtn");
+    const container = document.getElementById("container");
+    const shapeselect = document.getElementById("shape");
+     const colorselect = document.getElementById("color");
+
+
+    submitBtn.addEventListener("click", function () {
+    let number = inputTag.value;
+     let shape =shapeselect.value;
+      let color =colorselect.value;
+      container.innerHTML="";
+
+    //   console.log(" button Pressed ", number);
+
+    for (let i = 1; i <= number; i++) {
+        let boxEle = document.createElement("div");
+
+        boxEle.classList.add("box");
+         boxEle.classList.add(shape.value);
+        boxEle.style.backgroundColor=color;
+
+        container.appendChild(boxEle);
+    }
+    });
+  </script>
+</html>
+
+//git config --global user.email "namdevmayuri868@gmail.com"
+// git config --global user.name "Mayuri Namdev"

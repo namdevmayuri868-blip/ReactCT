@@ -1,0 +1,70 @@
+/* h1,p,h2{
+font-size:20px;
+color:aliceblue;
+background-color:aqua;
+} 
+ p{
+
+}
+.head1{
+    color:blueviolet;
+
+}
+.head2{
+    color:black;
+}
+nav ul li a{
+    color:brown;
+
+}
+div h1{
+    color:blue;
+} */
+ /* h1:hover{
+    background-color:pink;
+    font-size:30px;
+    font-style: oblique;
+    transition:5s;
+ }
+*{
+    color:blueviolet;
+}
+a:active{
+    background-color:green;
+    color:white;
+}
+input:checked {
+    border: medium dashed green;
+    outline: 5px solid deeppink;
+  } */
+
+p::first-line
+{
+color:blue;
+font-size:xx-large;
+color:red;
+}
+p::first-letter{
+font-size:34x;
+font-style:italic;
+text-decoration:underline;
+}
+p::after{
+ content: "😁";
+}
+p::before{
+content:"👌";
+}  
+p {
+font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+font-size:0rem;
+font-weight: bold;
+font-style: italic;
+line-height:1cm;
+color: brown;
+text-align: justify;
+text-transform: capitalize;
+letter-spacing: 4px;
+word-spacing: 2px;
+}
+  

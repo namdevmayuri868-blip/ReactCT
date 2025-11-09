@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhagavad Gita</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+</head>
+<body>
+    <!-- Header -->
+               
+    
+    <header>
+        <nav class="navbar">
+            <div class="logo">Bhagavad Gita Motivation tool</div>
+            <ul class="nav-links">
+                <li><a href="#">Chapters<i class="fas fa-chevron-down"></i></a></li>
+                <li><a href="#domain">Domains</a></li>
+                <li><a href="#chapter">About Gita</a></li>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#footer">Contact us</a></li>
+                
+            </ul>
+            <div class="language">
+                <i class="fas fa-globe"></i>
+                <select>
+                    <option>EN</option>
+                    <option>HI</option>
+                </select>
+            </div>
+        </nav>
+        
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-container">
+                <!-- Left Part: Verse of the Day -->
+                <div class="hero-left">
+                    <h2>Shloka of the Day</h2>
+                    <p id="shloka-text" class="verse-text">"Loading Shloka..."</p>
+                    <p id="shloka-ref" class="verse-reference"></p>
+                </div>
+        
+                <!-- Right Part: Anywhere, Anytime -->
+                <div class="hero-right">
+                    <h1>Experience the Gita<br>Anywhere, Anytime</h1>
+                    <button class="btn read-now" onclick="scrollToSection('domain')">Read now</button>
+                    <button class="btn get-started" onclick="openForm()">Get started</button>
+                </div>
+            </div>
+        </section>
+        
+        
+ 
+
+    
+
+
+
+
+  
+    <!-- <div class="section" id="anywhere-gita">
+      <h2>Anywhere Gita</h2>
+      <p id="shloka-text">Click the button to see a new shloka from the Bhagavad Gita!</p>
+
+      <button onclick="displayShloka()">Read Now</button>
+    </div>
+  </div>
+
+  <script>
+    // Array of Bhagavad Gita shlokas
+    const shlokas = [
+      "शरीरवाङ्मनोभिर्यत्कर्म प्रारभते नर: |",
+      "अधिष्ठाय मस्तकं शिरसा धर्ममाचर |",
+      "मणिक्यं य: समाचरेत् |",
+      // Add more shlokas as per your choice
+    ];
+
+    // Function to display a new random shloka
+    function displayShloka() {
+      const randomIndex = Math.floor(Math.random() * shlokas.length);
+      const newShloka = shlokas[randomIndex];
+      document.getElementById('shloka-text').innerText = newShloka;
+    }
+    
+  </script>
+
+
+
+
+
+ 
+
+
+
+
+        Hero Section
+        <section class="hero">
+            <h1>Experience the Gita<br>Anywhere, Anytime</h1>
+            <button class="btn">Read now</button>
+        </section>
+    </header>
+
+    Verse of the Day -->
+    <!-- <section class="verse">
+        <h2>Verse of the Day - BG 9.15</h2>
+        <p>Others also, sacrificing with the wisdom-sacrifice, worship Me, the All-Faced, as one, distinct, and manifold.</p>
+    </section>  -->
+
+    <main>
+        <!-- Domains Section -->
+        <!-- Domain Section -->
+        <section class="domains-container">
+            <h2>Domains</h2>
+            <div class="domains">
+                <!-- Leadership Quality Card -->
+                <div class="domain-card">
+                    <h3>Leadership Quality</h3>
+                    <p>Discover leadership lessons taught by Lord Krishna to guide and inspire in every situation.</p>
+                </div>
+        
+                <!-- Decision Making Card -->
+                <div class="domain-card">
+                    <h3>Decision Making</h3>
+                    <p>Learn to make rational, calm, and impactful decisions based on Gita’s teachings.</p>
+                </div>
+        
+                <!-- Self Growth Card -->
+                <div class="domain-card">
+                    <h3>Self Growth</h3>
+                    <p>Focus on personal transformation and inner development through the wisdom of the Gita.</p>
+                </div>
+        
+                <!-- Patience Card -->
+                <div class="domain-card">
+                    <h3>Patience</h3>
+                    <p>Develop patience to deal with challenges calmly and persevere towards your goals.</p>
+                </div>
+        
+                <!-- Mindfulness Card -->
+                <div class="domain-card">
+                    <h3>Mindfulness</h3>
+                    <p>Enhance your awareness and live in the present moment with teachings from the Gita.</p>
+                </div>
+        
+                <!-- Stress Management Card -->
+                <div class="domain-card">
+                    <h3>Stress Management</h3>
+                    <p>Learn to manage stress and anxiety by applying Gita’s principles of detachment and balance.</p>
+                </div>
+        
+                <!-- Purposeful Living Card -->
+                <div class="domain-card">
+                    <h3>Purposeful Living</h3>
+                    <p>Understand your purpose in life and strive for a meaningful existence inspired by the Gita.</p>
+                </div>
+            </div>
+        </section>
+        
+<!-- <section id="domains" class="domains">
+    <h2>Domains</h2>
+    <div class="domain-list">
+        <div class="domain-item">Leadership Quality</div>
+        <div class="domain-item">Decision Making</div>
+        <div class="domain-item">Self Growth</div>
+        <div class="domain-item">Mental Clarity</div>
+        <div class="domain-item">Focus and Discipline</div>
+        <div class="domain-item">Spiritual Awakening</div>
+        <div class="domain-item">Stress Management</div>
+        <div class="domain-item">Time Management</div>
+    </div>
+</section> -->
+
+<!-- Chapters Section -->
+
+<section id="chapters" class="chapters">
+    <h2>Chapters</h2>
+    <div class="chapter-list">
+        <div class="chapter-item">
+            <h3>Chapter 1: Arjuna Visada Yoga</h3>
+            <p>The chapter introduces the setting and moral dilemmas...</p>
+        </div>
+        <div class="chapter-item">
+            <h3>Chapter 2: Sankhya Yoga</h3>
+            <p>This chapter explains the essence of life and spirituality...</p>
+        </div>
+        <div class="chapter-item">
+            <h3>Chapter 3: Karma Yoga</h3>
+            <p>Krishna explains the importance of selfless action...</p>
+        </div>
+        <div class="chapter-item">
+            <h3>Chapter 4: Jnana Yoga</h3>
+            <p>The chapter reveals transcendental knowledge...</p>
+        </div>
+        <div class="chapter-item">
+            <h3>Chapter 5: Karma Sanyasa Yoga</h3>
+            <p>Krishna explains renunciation of actions...</p>
+        </div>
+        <div class="chapter-item">
+            <h3>Chapter 6: Dhyana Yoga</h3>
+            <p>This chapter discusses meditation as the ultimate practice...</p>
+        </div>
+    </div>
+</section>
+
+        
+    </main>
+    
+    <!-- Chapters Section -->
+    <!-- <section class="chapters">
+        <h2>Chapters</h2>
+        <div class="chapter-container">
+            <div class="chapter">
+                <h3>Chapter 1<br><span>Arjuna Visada Yoga</span></h3>
+                <p>Introduction to the Bhagavad Gita and Arjuna's dilemma.</p>
+            </div>
+            <div class="chapter">
+                <h3>Chapter 2<br><span>Sankhya Yoga</span></h3>
+                <p>The essence of Gita and Krishna's teachings begin.</p>
+            </div>
+            <!-- Add similar divs for other chapters -->
+        </div>
+    </section> -->
+
+    <!-- Subscription Section -->
+    <section class="subscribe">
+        <h2>Have the Shloka of the Day delivered to your inbox</h2>
+        <form>
+            <input type="text" placeholder="Enter Your Name" required>
+            <input type="email" placeholder="Enter Your Email" required>
+            <button type="submit">Subscribe</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 Bhagavad Gita</p>
+        </div>
+    </footer>
+    <!-- Footer Section -->
+<footer class="footer">
+    <div class="footer-links">
+        <a href="#">About Us</a>
+        <a href="#">App</a>
+        <a href="#">Bhagavad Gita AI</a>
+        <a href="#">Acknowledgements</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Blog</a>
+        <a href="#">Donate</a>
+        <a href="#">API</a>
+        <a href="#">Contact Us</a>
+    </div>
+
+    <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-x-twitter"></i></a>
+        <a href="#"><i class="fab fa-github"></i></a>
+    </div>
+
+    <div class="footer-copyright">
+        <p>&copy; 2024 Bhagavad Gita</p>
+       
+    </div>
+
+    <div class="footer-apps">
+        <a href="#">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/2560px-Google_Play_Store_badge_EN.svg.png" 
+                 alt="Google Play" class="app-badge">
+        </a>
+        <a href="#">
+            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" 
+                 alt="App Store" class="app-badge">
+        </a>
+    </div>
+</footer>
+
+</body>
+</html>
